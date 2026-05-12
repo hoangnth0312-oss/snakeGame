@@ -1,0 +1,14 @@
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\obj\Debug\net10.0\snakeGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\obj\Debug\net10.0\snakeGame.AssemblyInfoInputs.cache
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\obj\Debug\net10.0\snakeGame.AssemblyInfo.cs
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\obj\Debug\net10.0\snakeGame.csproj.CoreCompileInputs.cache
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\bin\Debug\net10.0\snakeGame.exe
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\bin\Debug\net10.0\snakeGame.deps.json
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\bin\Debug\net10.0\snakeGame.runtimeconfig.json
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\bin\Debug\net10.0\snakeGame.dll
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\bin\Debug\net10.0\snakeGame.pdb
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\obj\Debug\net10.0\snakeGame.dll
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\obj\Debug\net10.0\refint\snakeGame.dll
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\obj\Debug\net10.0\snakeGame.pdb
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\obj\Debug\net10.0\snakeGame.genruntimeconfig.cache
+C:\Users\Kun\RiderProjects\snakeGame\snakeGame\obj\Debug\net10.0\ref\snakeGame.dll
